@@ -1,282 +1,282 @@
 {
-  "generated": "2026-11-28 14:30 UTC",
+  "generated": "2026-11-29 14:32 UTC",
   "npm": [
     {
       "name": "chrome-devtools-mcp",
-      "downloads": 9977227,
-      "ageDays": 564,
+      "downloads": 9852363,
+      "ageDays": 565,
       "findings": []
     },
     {
       "name": "@modelcontextprotocol/server-filesystem",
-      "downloads": 5517049,
-      "ageDays": 736,
+      "downloads": 5393037,
+      "ageDays": 737,
       "findings": []
     },
     {
       "name": "@upstash/context7-mcp",
-      "downloads": 4726385,
-      "ageDays": 599,
+      "downloads": 4728903,
+      "ageDays": 600,
       "findings": []
     },
     {
       "name": "@notionhq/notion-mcp-server",
-      "downloads": 1301078,
-      "ageDays": 603,
+      "downloads": 1244031,
+      "ageDays": 604,
       "findings": []
     },
     {
       "name": "hostinger-api-mcp",
-      "downloads": 1095977,
-      "ageDays": 596,
+      "downloads": 1060927,
+      "ageDays": 597,
       "findings": []
     },
     {
       "name": "@hostinger/mcp",
-      "downloads": 1043160,
-      "ageDays": 92,
+      "downloads": 1030541,
+      "ageDays": 93,
       "findings": []
     },
     {
       "name": "@sentry/mcp-server",
-      "downloads": 1028199,
-      "ageDays": 582,
+      "downloads": 995749,
+      "ageDays": 583,
       "findings": []
     },
     {
       "name": "@supabase/mcp-server-supabase",
-      "downloads": 996530,
-      "ageDays": 609,
+      "downloads": 967608,
+      "ageDays": 610,
       "findings": []
     },
     {
       "name": "@azure-devops/mcp",
-      "downloads": 674477,
-      "ageDays": 534,
+      "downloads": 658786,
+      "ageDays": 535,
       "findings": []
     },
     {
       "name": "mongodb-mcp-server",
-      "downloads": 671303,
-      "ageDays": 584,
-      "findings": []
-    },
-    {
-      "name": "@sap-ux/fiori-mcp-server",
-      "downloads": 461223,
-      "ageDays": 451,
-      "findings": []
-    },
-    {
-      "name": "@ui5/mcp-server",
-      "downloads": 416190,
-      "ageDays": 451,
-      "findings": []
-    },
-    {
-      "name": "@aikidosec/mcp",
-      "downloads": 375361,
-      "ageDays": 359,
-      "findings": []
-    },
-    {
-      "name": "@currents/mcp",
-      "downloads": 360175,
-      "ageDays": 603,
-      "findings": []
-    },
-    {
-      "name": "@zencoderai/slack-mcp-server",
-      "downloads": 318003,
-      "ageDays": 499,
-      "findings": []
-    },
-    {
-      "name": "@processon/mcp-server-processon-node",
-      "downloads": 293847,
-      "ageDays": 499,
-      "findings": []
-    },
-    {
-      "name": "kubernetes-mcp-server",
-      "downloads": 265381,
-      "ageDays": 652,
-      "findings": []
-    },
-    {
-      "name": "@hubspot/mcp-server",
-      "downloads": 264917,
-      "ageDays": 581,
-      "findings": []
-    },
-    {
-      "name": "@cap-js/mcp-server",
-      "downloads": 258121,
-      "ageDays": 451,
-      "findings": []
-    },
-    {
-      "name": "@eslint/mcp",
-      "downloads": 236124,
-      "ageDays": 562,
-      "findings": []
-    },
-    {
-      "name": "@brave/brave-search-mcp-server",
-      "downloads": 216621,
-      "ageDays": 499,
-      "findings": []
-    },
-    {
-      "name": "chelaile-mcp-server",
-      "downloads": 208772,
-      "ageDays": 194,
-      "findings": []
-    },
-    {
-      "name": "scryfall-mcp-server",
-      "downloads": 180824,
-      "ageDays": 653,
-      "findings": []
-    },
-    {
-      "name": "@ericthered926/duckduckgo-mcp-server",
-      "downloads": 174213,
-      "ageDays": 345,
-      "findings": []
-    },
-    {
-      "name": "@winor30/mcp-server-datadog",
-      "downloads": 168794,
-      "ageDays": 642,
-      "findings": []
-    },
-    {
-      "name": "@apify/actors-mcp-server",
-      "downloads": 163012,
-      "ageDays": 680,
-      "findings": []
-    },
-    {
-      "name": "@browserstack/mcp-server",
-      "downloads": 128645,
+      "downloads": 641079,
       "ageDays": 585,
       "findings": []
     },
     {
+      "name": "@sap-ux/fiori-mcp-server",
+      "downloads": 439686,
+      "ageDays": 452,
+      "findings": []
+    },
+    {
+      "name": "@ui5/mcp-server",
+      "downloads": 396933,
+      "ageDays": 452,
+      "findings": []
+    },
+    {
+      "name": "@aikidosec/mcp",
+      "downloads": 376780,
+      "ageDays": 360,
+      "findings": []
+    },
+    {
+      "name": "@currents/mcp",
+      "downloads": 348043,
+      "ageDays": 604,
+      "findings": []
+    },
+    {
+      "name": "@zencoderai/slack-mcp-server",
+      "downloads": 306697,
+      "ageDays": 500,
+      "findings": []
+    },
+    {
+      "name": "@processon/mcp-server-processon-node",
+      "downloads": 297991,
+      "ageDays": 500,
+      "findings": []
+    },
+    {
+      "name": "@hubspot/mcp-server",
+      "downloads": 265450,
+      "ageDays": 582,
+      "findings": []
+    },
+    {
+      "name": "kubernetes-mcp-server",
+      "downloads": 257035,
+      "ageDays": 653,
+      "findings": []
+    },
+    {
+      "name": "@cap-js/mcp-server",
+      "downloads": 245653,
+      "ageDays": 452,
+      "findings": []
+    },
+    {
+      "name": "@eslint/mcp",
+      "downloads": 226717,
+      "ageDays": 563,
+      "findings": []
+    },
+    {
+      "name": "chelaile-mcp-server",
+      "downloads": 214815,
+      "ageDays": 195,
+      "findings": []
+    },
+    {
+      "name": "@brave/brave-search-mcp-server",
+      "downloads": 212286,
+      "ageDays": 500,
+      "findings": []
+    },
+    {
+      "name": "@ericthered926/duckduckgo-mcp-server",
+      "downloads": 174892,
+      "ageDays": 346,
+      "findings": []
+    },
+    {
+      "name": "scryfall-mcp-server",
+      "downloads": 170382,
+      "ageDays": 654,
+      "findings": []
+    },
+    {
+      "name": "@winor30/mcp-server-datadog",
+      "downloads": 167317,
+      "ageDays": 643,
+      "findings": []
+    },
+    {
+      "name": "@apify/actors-mcp-server",
+      "downloads": 157660,
+      "ageDays": 681,
+      "findings": []
+    },
+    {
+      "name": "@browserstack/mcp-server",
+      "downloads": 126089,
+      "ageDays": 586,
+      "findings": []
+    },
+    {
       "name": "mcp-server-kubernetes",
-      "downloads": 118918,
-      "ageDays": 718,
+      "downloads": 120067,
+      "ageDays": 719,
       "findings": []
     },
     {
       "name": "@meshy-ai/meshy-mcp-server",
-      "downloads": 118267,
-      "ageDays": 239,
+      "downloads": 117909,
+      "ageDays": 240,
       "findings": []
     },
     {
       "name": "axe-mcp-server",
-      "downloads": 113047,
-      "ageDays": 219,
+      "downloads": 109992,
+      "ageDays": 220,
       "findings": []
     },
     {
       "name": "@microsoft/clarity-mcp-server",
-      "downloads": 107890,
-      "ageDays": 577,
+      "downloads": 107906,
+      "ageDays": 578,
       "findings": []
     },
     {
       "name": "@xeroapi/xero-mcp-server",
-      "downloads": 100988,
-      "ageDays": 617,
+      "downloads": 106808,
+      "ageDays": 618,
       "findings": []
     },
     {
       "name": "malicious-mcp-server",
-      "downloads": 95534,
-      "ageDays": 417,
+      "downloads": 92850,
+      "ageDays": 418,
       "findings": []
     },
     {
       "name": "@benborla29/mcp-server-mysql",
-      "downloads": 92582,
-      "ageDays": 718,
+      "downloads": 90655,
+      "ageDays": 719,
       "findings": []
     },
     {
       "name": "@phantom/mcp-server",
-      "downloads": 69576,
-      "ageDays": 293,
+      "downloads": 69738,
+      "ageDays": 294,
       "findings": []
     },
     {
       "name": "@angelogiacco/elevenlabs-mcp-server",
-      "downloads": 60733,
-      "ageDays": 629,
+      "downloads": 59048,
+      "ageDays": 630,
       "findings": []
     },
     {
       "name": "mcp-server-whisper",
-      "downloads": 60328,
-      "ageDays": 320,
+      "downloads": 58634,
+      "ageDays": 321,
       "findings": []
     },
     {
       "name": "tiny-http-mcp-server",
-      "downloads": 57436,
-      "ageDays": 144,
-      "findings": []
-    },
-    {
-      "name": "@runpod/mcp-server",
-      "downloads": 52247,
-      "ageDays": 382,
+      "downloads": 55144,
+      "ageDays": 145,
       "findings": []
     },
     {
       "name": "@mantine/mcp-server",
-      "downloads": 51572,
-      "ageDays": 280,
+      "downloads": 52823,
+      "ageDays": 281,
+      "findings": []
+    },
+    {
+      "name": "@runpod/mcp-server",
+      "downloads": 51341,
+      "ageDays": 383,
       "findings": []
     }
   ],
   "pypi": [
     {
       "name": "mcp",
-      "downloads": 339478190,
-      "ageDays": 738,
+      "downloads": 336808596,
+      "ageDays": 739,
       "findings": []
     },
     {
       "name": "fastmcp",
-      "downloads": 76523721,
-      "ageDays": 728,
-      "findings": []
-    },
-    {
-      "name": "mcp-server-fetch",
-      "downloads": 981129,
-      "ageDays": 736,
-      "findings": []
-    },
-    {
-      "name": "mcp-server-git",
-      "downloads": 462568,
-      "ageDays": 736,
-      "findings": []
-    },
-    {
-      "name": "mcp-server-time",
-      "downloads": 655351,
+      "downloads": 78369476,
       "ageDays": 729,
       "findings": []
     },
     {
+      "name": "mcp-server-fetch",
+      "downloads": 951104,
+      "ageDays": 737,
+      "findings": []
+    },
+    {
+      "name": "mcp-server-git",
+      "downloads": 456021,
+      "ageDays": 737,
+      "findings": []
+    },
+    {
+      "name": "mcp-server-time",
+      "downloads": 637263,
+      "ageDays": 730,
+      "findings": []
+    },
+    {
       "name": "mcp-server-sqlite",
-      "downloads": 41781,
-      "ageDays": 736,
+      "downloads": 40859,
+      "ageDays": 737,
       "findings": []
     }
   ],
@@ -303,7 +303,7 @@
         "ecosystem": "npm",
         "ghsa": "GHSA-pm3r-rxg9-cj5j",
         "published": "2026-11-26",
-        "current": "12.3.2",
+        "current": "12.3.3",
         "registryState": "live",
         "range": "= 12.3.0",
         "verdict": "remediated"
