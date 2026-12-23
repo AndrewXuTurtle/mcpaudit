@@ -1,282 +1,282 @@
 {
-  "generated": "2026-12-22 12:57 UTC",
+  "generated": "2026-12-23 12:40 UTC",
   "npm": [
     {
       "name": "chrome-devtools-mcp",
-      "downloads": 14250344,
-      "ageDays": 588,
-      "findings": []
-    },
-    {
-      "name": "@storybook/mcp",
-      "downloads": 12366976,
-      "ageDays": 425,
+      "downloads": 14585490,
+      "ageDays": 589,
       "findings": []
     },
     {
       "name": "@upstash/context7-mcp",
-      "downloads": 6005857,
-      "ageDays": 623,
+      "downloads": 6368435,
+      "ageDays": 624,
       "findings": []
     },
     {
       "name": "@modelcontextprotocol/server-filesystem",
-      "downloads": 5516610,
-      "ageDays": 760,
+      "downloads": 5594907,
+      "ageDays": 761,
       "findings": []
     },
     {
       "name": "@processon/mcp-server-processon-node",
-      "downloads": 4565030,
-      "ageDays": 523,
+      "downloads": 4868763,
+      "ageDays": 524,
       "findings": []
     },
     {
       "name": "@notionhq/notion-mcp-server",
-      "downloads": 1668337,
-      "ageDays": 627,
+      "downloads": 1718055,
+      "ageDays": 628,
       "findings": []
     },
     {
       "name": "mongodb-mcp-server",
-      "downloads": 1368819,
-      "ageDays": 608,
+      "downloads": 1441209,
+      "ageDays": 609,
       "findings": []
     },
     {
       "name": "@cnbcool/mcp-server",
-      "downloads": 1181283,
-      "ageDays": 645,
+      "downloads": 1263963,
+      "ageDays": 646,
       "findings": []
     },
     {
       "name": "@sentry/mcp-server",
-      "downloads": 1057674,
-      "ageDays": 606,
+      "downloads": 1086744,
+      "ageDays": 607,
       "findings": []
     },
     {
       "name": "@supabase/mcp-server-supabase",
-      "downloads": 705162,
-      "ageDays": 633,
-      "findings": []
-    },
-    {
-      "name": "@aikidosec/mcp",
-      "downloads": 385344,
-      "ageDays": 383,
+      "downloads": 711766,
+      "ageDays": 634,
       "findings": []
     },
     {
       "name": "@sap-ux/fiori-mcp-server",
-      "downloads": 384539,
-      "ageDays": 475,
+      "downloads": 400311,
+      "ageDays": 476,
+      "findings": []
+    },
+    {
+      "name": "@aikidosec/mcp",
+      "downloads": 394705,
+      "ageDays": 384,
       "findings": []
     },
     {
       "name": "@ui5/mcp-server",
-      "downloads": 317926,
-      "ageDays": 475,
+      "downloads": 327487,
+      "ageDays": 476,
       "findings": []
     },
     {
       "name": "@hubspot/mcp-server",
-      "downloads": 288608,
-      "ageDays": 605,
+      "downloads": 294288,
+      "ageDays": 606,
       "findings": []
     },
     {
       "name": "@eslint/mcp",
-      "downloads": 281574,
-      "ageDays": 586,
+      "downloads": 291317,
+      "ageDays": 587,
       "findings": []
     },
     {
       "name": "kubernetes-mcp-server",
-      "downloads": 246536,
-      "ageDays": 675,
+      "downloads": 251491,
+      "ageDays": 676,
       "findings": []
     },
     {
       "name": "@xeroapi/xero-mcp-server",
-      "downloads": 209630,
-      "ageDays": 641,
+      "downloads": 211498,
+      "ageDays": 642,
       "findings": []
     },
     {
       "name": "@zencoderai/slack-mcp-server",
-      "downloads": 207693,
-      "ageDays": 523,
+      "downloads": 208319,
+      "ageDays": 524,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-base",
-      "downloads": 205573,
-      "ageDays": 243,
+      "downloads": 206910,
+      "ageDays": 244,
       "findings": []
     },
     {
       "name": "@cap-js/mcp-server",
-      "downloads": 193041,
-      "ageDays": 475,
+      "downloads": 198686,
+      "ageDays": 476,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-inventory",
-      "downloads": 190746,
-      "ageDays": 243,
+      "downloads": 191034,
+      "ageDays": 244,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-config",
-      "downloads": 188854,
-      "ageDays": 32,
+      "downloads": 189088,
+      "ageDays": 33,
+      "findings": []
+    },
+    {
+      "name": "@currents/mcp",
+      "downloads": 186774,
+      "ageDays": 628,
       "findings": []
     },
     {
       "name": "chelaile-mcp-server",
-      "downloads": 160646,
-      "ageDays": 218,
-      "findings": []
-    },
-    {
-      "name": "@ericthered926/duckduckgo-mcp-server",
-      "downloads": 151869,
-      "ageDays": 369,
+      "downloads": 157084,
+      "ageDays": 219,
       "findings": []
     },
     {
       "name": "@browserstack/mcp-server",
-      "downloads": 130402,
-      "ageDays": 608,
+      "downloads": 137505,
+      "ageDays": 609,
       "findings": []
     },
     {
       "name": "@apify/actors-mcp-server",
-      "downloads": 125477,
-      "ageDays": 704,
+      "downloads": 128536,
+      "ageDays": 705,
       "findings": []
     },
     {
       "name": "@microsoft/clarity-mcp-server",
-      "downloads": 121389,
-      "ageDays": 601,
+      "downloads": 121876,
+      "ageDays": 602,
       "findings": []
     },
     {
       "name": "@winor30/mcp-server-datadog",
-      "downloads": 119120,
-      "ageDays": 666,
+      "downloads": 120167,
+      "ageDays": 667,
       "findings": []
     },
     {
       "name": "malicious-mcp-server",
-      "downloads": 106719,
-      "ageDays": 441,
+      "downloads": 108917,
+      "ageDays": 442,
       "findings": []
     },
     {
       "name": "mcp-server-kubernetes",
-      "downloads": 99638,
-      "ageDays": 742,
+      "downloads": 95067,
+      "ageDays": 743,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-consent",
-      "downloads": 93276,
-      "ageDays": 243,
+      "downloads": 93427,
+      "ageDays": 244,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-workflows",
-      "downloads": 90709,
-      "ageDays": 243,
+      "downloads": 90885,
+      "ageDays": 244,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-admin",
-      "downloads": 90207,
-      "ageDays": 243,
-      "findings": []
-    },
-    {
-      "name": "@transcend-io/mcp-server-discovery",
-      "downloads": 89779,
-      "ageDays": 243,
+      "downloads": 90400,
+      "ageDays": 244,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-dsr",
-      "downloads": 89374,
-      "ageDays": 243,
+      "downloads": 89557,
+      "ageDays": 244,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-preferences",
-      "downloads": 89037,
-      "ageDays": 243,
+      "downloads": 89232,
+      "ageDays": 244,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-assessment",
-      "downloads": 88664,
-      "ageDays": 243,
-      "findings": []
-    },
-    {
-      "name": "@transcend-io/mcp-server-policy",
-      "downloads": 86578,
-      "ageDays": 97,
+      "downloads": 88844,
+      "ageDays": 244,
       "findings": []
     },
     {
       "name": "@phantom/mcp-server",
-      "downloads": 77581,
-      "ageDays": 317,
+      "downloads": 76998,
+      "ageDays": 318,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-docs",
-      "downloads": 73568,
-      "ageDays": 167,
+      "downloads": 73811,
+      "ageDays": 168,
+      "findings": []
+    },
+    {
+      "name": "@meshy-ai/meshy-mcp-server",
+      "downloads": 73391,
+      "ageDays": 263,
+      "findings": []
+    },
+    {
+      "name": "@mantine/mcp-server",
+      "downloads": 70867,
+      "ageDays": 305,
+      "findings": []
+    },
+    {
+      "name": "@qase/mcp-server",
+      "downloads": 68338,
+      "ageDays": 419,
       "findings": []
     }
   ],
   "pypi": [
     {
       "name": "mcp",
-      "downloads": 395340594,
-      "ageDays": 762,
+      "downloads": 403502380,
+      "ageDays": 763,
       "findings": []
     },
     {
       "name": "fastmcp",
-      "downloads": 148815147,
-      "ageDays": 752,
-      "findings": []
-    },
-    {
-      "name": "mcp-server-fetch",
-      "downloads": 841790,
-      "ageDays": 759,
-      "findings": []
-    },
-    {
-      "name": "mcp-server-git",
-      "downloads": 473315,
-      "ageDays": 760,
-      "findings": []
-    },
-    {
-      "name": "mcp-server-time",
-      "downloads": 498143,
+      "downloads": 153210669,
       "ageDays": 753,
       "findings": []
     },
     {
-      "name": "mcp-server-sqlite",
-      "downloads": 40759,
+      "name": "mcp-server-fetch",
+      "downloads": 839867,
       "ageDays": 760,
+      "findings": []
+    },
+    {
+      "name": "mcp-server-git",
+      "downloads": 475633,
+      "ageDays": 761,
+      "findings": []
+    },
+    {
+      "name": "mcp-server-time",
+      "downloads": 505513,
+      "ageDays": 754,
+      "findings": []
+    },
+    {
+      "name": "mcp-server-sqlite",
+      "downloads": 40858,
+      "ageDays": 761,
       "findings": []
     }
   ],
@@ -294,10 +294,310 @@
     ]
   },
   "malware": {
-    "scanned": 52231,
+    "scanned": 52238,
     "capped": true,
     "failed": null,
     "list": [
+      {
+        "package": "@modelcontextprotcol/util18",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-mhfg-p54r-q2vr",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util14",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-j6mf-mcwv-pg7x",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util17",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-rccw-f685-fp9g",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util15",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-h2p8-q934-vx7h",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util16",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-wfp4-qvwv-wff5",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util8",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-mgp8-5cpg-vwcq",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util10",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-3699-w6cw-grw9",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util6",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-w87j-h5mp-7cw6",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util11",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-f5mc-xq5w-qfwc",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util13",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-5p2q-vjvc-587g",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util12",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-qv7p-hhrw-jfxw",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util2",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-4c67-mc88-6h92",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/ext-app",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-fmpf-w73p-9qj2",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util7",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-rw2j-pqm3-8g8c",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util4",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-8vhg-gvpg-pwqg",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util9",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-ph5r-c3jh-q9qp",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util1",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-9w88-2mmj-gq7x",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util3",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-8wfw-w79q-229p",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/cor",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-4j77-w8g7-rcmh",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/nod",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-jv2r-5m9v-mx4f",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/util5",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-pqp7-pwv2-frmm",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/cleint",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-m7wr-jgc2-9px8",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/clien",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-fx76-vj6p-f95r",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/serve",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-vrjp-v9qf-4rf6",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "@modelcontextprotcol/sever",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-jx74-4gwh-3gw5",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "chroe-devtools-mcp",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-5g4h-6x93-jj5x",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "chrrome-devtools-mcp",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-8c9h-f7f3-mmqf",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "chrome-dvtools-mcp",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-rwjg-p9hw-fpm3",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "hrome-devtools-mcp",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-rxxh-6vjg-g4p5",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
+      {
+        "package": "chrome-devtoosl-mcp",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-g3vp-842p-q43j",
+        "published": "2026-12-22",
+        "current": "0.0.1-security",
+        "registryState": "security-held",
+        "range": null,
+        "verdict": "security-held"
+      },
       {
         "package": "lighter-points-mcp",
         "ecosystem": "pip",
@@ -423,7 +723,7 @@
         "ecosystem": "npm",
         "ghsa": "GHSA-9jm3-mgww-9x75",
         "published": "2026-12-07",
-        "current": "0.2.75",
+        "current": "0.2.77",
         "registryState": "live",
         "range": "= 0.2.21",
         "verdict": "remediated"
