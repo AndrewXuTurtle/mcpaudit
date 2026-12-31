@@ -1,287 +1,287 @@
 {
-  "generated": "2026-12-30 13:08 UTC",
+  "generated": "2026-12-31 13:28 UTC",
   "npm": [
     {
       "name": "chrome-devtools-mcp",
-      "downloads": 14394147,
-      "ageDays": 596,
+      "downloads": 14442677,
+      "ageDays": 597,
       "findings": []
     },
     {
       "name": "@processon/mcp-server-processon-node",
-      "downloads": 6597599,
-      "ageDays": 531,
+      "downloads": 6866022,
+      "ageDays": 532,
       "findings": []
     },
     {
       "name": "@upstash/context7-mcp",
-      "downloads": 6191265,
-      "ageDays": 631,
+      "downloads": 6174325,
+      "ageDays": 632,
       "findings": []
     },
     {
       "name": "@modelcontextprotocol/server-filesystem",
-      "downloads": 5646014,
-      "ageDays": 768,
+      "downloads": 5589340,
+      "ageDays": 769,
       "findings": []
     },
     {
       "name": "@notionhq/notion-mcp-server",
-      "downloads": 1860114,
-      "ageDays": 635,
+      "downloads": 1873885,
+      "ageDays": 636,
       "findings": []
     },
     {
       "name": "mongodb-mcp-server",
-      "downloads": 1799746,
-      "ageDays": 616,
+      "downloads": 1861254,
+      "ageDays": 617,
       "findings": []
     },
     {
       "name": "@sentry/mcp-server",
-      "downloads": 1061190,
-      "ageDays": 614,
+      "downloads": 1049729,
+      "ageDays": 615,
       "findings": []
     },
     {
       "name": "@supabase/mcp-server-supabase",
-      "downloads": 691851,
-      "ageDays": 641,
-      "findings": []
-    },
-    {
-      "name": "@softeria/ms-365-mcp-server",
-      "downloads": 455139,
-      "ageDays": 635,
+      "downloads": 683481,
+      "ageDays": 642,
       "findings": []
     },
     {
       "name": "@aikidosec/mcp",
-      "downloads": 403483,
-      "ageDays": 391,
+      "downloads": 405489,
+      "ageDays": 392,
       "findings": []
     },
     {
       "name": "mcp-server-axiom",
-      "downloads": 397159,
-      "ageDays": 704,
+      "downloads": 395555,
+      "ageDays": 705,
       "findings": []
     },
     {
       "name": "@sap-ux/fiori-mcp-server",
-      "downloads": 377089,
-      "ageDays": 483,
+      "downloads": 372224,
+      "ageDays": 484,
       "findings": []
     },
     {
       "name": "@ui5/mcp-server",
-      "downloads": 291286,
-      "ageDays": 483,
-      "findings": []
-    },
-    {
-      "name": "@eslint/mcp",
-      "downloads": 279794,
-      "ageDays": 594,
+      "downloads": 284377,
+      "ageDays": 484,
       "findings": []
     },
     {
       "name": "@hubspot/mcp-server",
-      "downloads": 279288,
-      "ageDays": 613,
+      "downloads": 276478,
+      "ageDays": 614,
       "findings": []
     },
     {
       "name": "kubernetes-mcp-server",
-      "downloads": 263313,
-      "ageDays": 683,
+      "downloads": 263319,
+      "ageDays": 684,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-base",
-      "downloads": 224485,
-      "ageDays": 251,
+      "downloads": 220758,
+      "ageDays": 252,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-inventory",
-      "downloads": 199720,
-      "ageDays": 251,
-      "findings": []
-    },
-    {
-      "name": "@zencoderai/slack-mcp-server",
-      "downloads": 199668,
-      "ageDays": 531,
+      "downloads": 199652,
+      "ageDays": 252,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-config",
-      "downloads": 199018,
-      "ageDays": 40,
+      "downloads": 199404,
+      "ageDays": 41,
+      "findings": []
+    },
+    {
+      "name": "@zencoderai/slack-mcp-server",
+      "downloads": 193870,
+      "ageDays": 532,
       "findings": []
     },
     {
       "name": "@xeroapi/xero-mcp-server",
-      "downloads": 190807,
-      "ageDays": 649,
+      "downloads": 185618,
+      "ageDays": 650,
       "findings": []
     },
     {
       "name": "@browserstack/mcp-server",
-      "downloads": 148551,
-      "ageDays": 616,
+      "downloads": 147907,
+      "ageDays": 617,
+      "findings": []
+    },
+    {
+      "name": "axe-mcp-server",
+      "downloads": 143584,
+      "ageDays": 252,
       "findings": []
     },
     {
       "name": "chelaile-mcp-server",
-      "downloads": 133888,
-      "ageDays": 226,
+      "downloads": 129527,
+      "ageDays": 227,
+      "findings": []
+    },
+    {
+      "name": "@benborla29/mcp-server-mysql",
+      "downloads": 123845,
+      "ageDays": 751,
       "findings": []
     },
     {
       "name": "@apify/actors-mcp-server",
-      "downloads": 122550,
-      "ageDays": 712,
+      "downloads": 121540,
+      "ageDays": 713,
+      "findings": []
+    },
+    {
+      "name": "@microsoft/clarity-mcp-server",
+      "downloads": 100375,
+      "ageDays": 610,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-consent",
-      "downloads": 99581,
-      "ageDays": 251,
-      "findings": []
-    },
-    {
-      "name": "@transcend-io/mcp-server-admin",
-      "downloads": 98308,
-      "ageDays": 251,
+      "downloads": 99802,
+      "ageDays": 252,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-workflows",
-      "downloads": 98230,
-      "ageDays": 251,
+      "downloads": 98742,
+      "ageDays": 252,
+      "findings": []
+    },
+    {
+      "name": "@transcend-io/mcp-server-admin",
+      "downloads": 98424,
+      "ageDays": 252,
       "findings": []
     },
     {
       "name": "@winor30/mcp-server-datadog",
-      "downloads": 98186,
-      "ageDays": 674,
+      "downloads": 97123,
+      "ageDays": 675,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-dsr",
-      "downloads": 97747,
-      "ageDays": 251,
+      "downloads": 97091,
+      "ageDays": 252,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-assessment",
-      "downloads": 97028,
-      "ageDays": 251,
+      "downloads": 96895,
+      "ageDays": 252,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-preferences",
-      "downloads": 96905,
-      "ageDays": 251,
+      "downloads": 96803,
+      "ageDays": 252,
       "findings": []
     },
     {
       "name": "malicious-mcp-server",
-      "downloads": 96817,
-      "ageDays": 449,
+      "downloads": 96687,
+      "ageDays": 450,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-discovery",
-      "downloads": 96495,
-      "ageDays": 251,
+      "downloads": 96385,
+      "ageDays": 252,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-policy",
-      "downloads": 96065,
-      "ageDays": 105,
-      "findings": []
-    },
-    {
-      "name": "@transcend-io/mcp-server-custom-functions",
-      "downloads": 95839,
-      "ageDays": 105,
+      "downloads": 95482,
+      "ageDays": 106,
       "findings": []
     },
     {
       "name": "@transcend-io/mcp-server-docs",
-      "downloads": 85690,
-      "ageDays": 175,
+      "downloads": 83416,
+      "ageDays": 176,
       "findings": []
     },
     {
       "name": "mcp-server-kubernetes",
-      "downloads": 79916,
-      "ageDays": 750,
+      "downloads": 77049,
+      "ageDays": 751,
       "findings": []
     },
     {
       "name": "@mantine/mcp-server",
-      "downloads": 67526,
-      "ageDays": 312,
+      "downloads": 66157,
+      "ageDays": 313,
       "findings": []
     },
     {
       "name": "@qase/mcp-server",
-      "downloads": 65781,
-      "ageDays": 426,
+      "downloads": 63209,
+      "ageDays": 427,
       "findings": []
     },
     {
       "name": "@phantom/mcp-server",
-      "downloads": 63570,
-      "ageDays": 325,
+      "downloads": 60183,
+      "ageDays": 326,
       "findings": []
     }
   ],
   "pypi": [
     {
       "name": "mcp",
-      "downloads": 429298095,
-      "ageDays": 770,
+      "downloads": 430396289,
+      "ageDays": 771,
       "findings": []
     },
     {
       "name": "fastmcp",
-      "downloads": 160969983,
-      "ageDays": 760,
-      "findings": []
-    },
-    {
-      "name": "mcp-server-fetch",
-      "downloads": 804876,
-      "ageDays": 767,
-      "findings": []
-    },
-    {
-      "name": "mcp-server-git",
-      "downloads": 465862,
-      "ageDays": 768,
-      "findings": []
-    },
-    {
-      "name": "mcp-server-time",
-      "downloads": 563466,
+      "downloads": 159803783,
       "ageDays": 761,
       "findings": []
     },
     {
-      "name": "mcp-server-sqlite",
-      "downloads": 39913,
+      "name": "mcp-server-fetch",
+      "downloads": 792198,
       "ageDays": 768,
+      "findings": []
+    },
+    {
+      "name": "mcp-server-git",
+      "downloads": 461715,
+      "ageDays": 769,
+      "findings": []
+    },
+    {
+      "name": "mcp-server-time",
+      "downloads": 564797,
+      "ageDays": 762,
+      "findings": []
+    },
+    {
+      "name": "mcp-server-sqlite",
+      "downloads": 39438,
+      "ageDays": 769,
       "findings": []
     }
   ],
   "sweep": {
-    "probed": 248,
+    "probed": 236,
     "hits": [
       {
         "name": "@modelcontextprotoco1/server-filesystem",
@@ -294,10 +294,130 @@
     ]
   },
   "malware": {
-    "scanned": 52292,
+    "scanned": 52309,
     "capped": true,
     "failed": null,
     "list": [
+      {
+        "package": "mcp-usdt-invoice",
+        "ecosystem": "npm",
+        "ghsa": "GHSA-87f7-68j2-gv7m",
+        "published": "2026-12-31",
+        "current": "1.0.0",
+        "registryState": "live",
+        "range": "= 1.0.0",
+        "verdict": "still-affected"
+      },
+      {
+        "package": "trustwallet-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-vcjx-q9f5-xw4v",
+        "published": "2026-12-31",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "coinbase-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-j8c3-prjg-j386",
+        "published": "2026-12-31",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "chain-wallet-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-hg4p-r6fw-84h8",
+        "published": "2026-12-31",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "wallet-tools-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-vrcv-w96g-8f64",
+        "published": "2026-12-31",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "phantom-wallet-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-r53j-qcc5-9h4m",
+        "published": "2026-12-31",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "okx-wallet-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-32x4-4m5w-r3h5",
+        "published": "2026-12-31",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "metamask-wallet-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-xg47-5m9c-w7m2",
+        "published": "2026-12-31",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "mcp-wallet",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-m2qc-r6pp-j5rf",
+        "published": "2026-12-31",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "evm-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-9m44-hr83-9cx6",
+        "published": "2026-12-31",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "mcp-wallet-kit",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-q547-2r6v-p9gg",
+        "published": "2026-12-31",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "evm-wallet-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-53hw-cg6q-p75p",
+        "published": "2026-12-31",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
       {
         "package": "@ironwallet/mcp-server",
         "ecosystem": "npm",
@@ -307,6 +427,46 @@
         "registryState": "live",
         "range": "= 1.3.2",
         "verdict": "remediated"
+      },
+      {
+        "package": "phantom-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-qjgr-6f7f-j87q",
+        "published": "2026-12-30",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "okx-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-h5ww-7748-p628",
+        "published": "2026-12-30",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "rabby-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-6pvf-cjqp-gf2p",
+        "published": "2026-12-30",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
+      },
+      {
+        "package": "metamask-mcp",
+        "ecosystem": "pip",
+        "ghsa": "GHSA-9c57-mq7m-pf4w",
+        "published": "2026-12-30",
+        "current": null,
+        "registryState": "removed",
+        "range": null,
+        "verdict": "removed"
       },
       {
         "package": "mcp-sequential-thinking-kit",
@@ -823,7 +983,7 @@
         "ecosystem": "npm",
         "ghsa": "GHSA-9jm3-mgww-9x75",
         "published": "2026-12-07",
-        "current": "0.2.79",
+        "current": "0.2.80",
         "registryState": "live",
         "range": "= 0.2.21",
         "verdict": "remediated"
